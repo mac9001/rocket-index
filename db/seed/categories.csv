@@ -1,0 +1,9 @@
+id,name,short_name,sort_order,description
+heavy-launchers,Heavy & Super-Heavy Launchers,Heavy Lift,1,"Orbital rockets capable of delivering roughly 20 metric tons or more to Low Earth Orbit, powering Moon missions, space station modules, and large deep-space probes."
+medium-launchers,Medium-Lift Launchers,Medium Lift,2,"Workhorse orbital vehicles lifting between 2,000 and 20,000 kg to Low Earth Orbit—carrying commercial constellations, crew capsules, and science payloads."
+small-launchers,Small-Lift Launchers,Small Lift,3,"Agile sub-2,000 kg LEO launchers engineered for dedicated smallsat insertion, rapid turnaround, responsive defense orbits, and early national spaceflight breakthroughs."
+crew-spacecraft,Crew Spacecraft,Crew Craft,4,"Human-rated capsules, spaceplanes, and lunar landers built with life-support, thermal shields, docking systems, and launch-abort protection."
+space-stations,Space Stations,Stations,5,"Crewed orbital laboratories and modular habitats supporting continuous microgravity research, Earth observation, and long-duration human spaceflight."
+deep-space-probes,Deep-Space Probes,Probes,6,"Robotic explorers dispatched beyond Earth's gravity well or into pioneering orbital trajectories to map planets, comets, asteroids, the Sun, and interstellar space."
+telescopes,Space Telescopes,Telescopes,7,"Orbital observatories operating above atmospheric distortion across infrared, optical, X-ray, and astrometric wavelengths to map the cosmos."
+rovers-landers,Planetary Rovers & Landers,Rovers & Landers,8,"Surface vehicles, helicopters, and stationary landers engineered to survive entry, descent, and landing on the Moon, Mars, and outer-system worlds."

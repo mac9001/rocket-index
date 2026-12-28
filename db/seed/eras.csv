@@ -1,0 +1,7 @@
+id,name,year_range,sort_order,description
+dawn-of-space,Dawn of Space,1957–1964,1,"The opening sprint of orbital flight: converted ballistic missiles, Sputnik 1, Explorer 1, Luna 2, and the first human orbital flights."
+apollo-race,Apollo & Moon Race,1965–1975,2,"Super-heavy lunar boosters, Gemini rendezvous rehearsals, Apollo CSM/LM Moon landings, the first space stations, and Viking Mars missions."
+shuttle-stations,Shuttle & Stations,1976–1997,3,"Partially reusable winged orbiters, modular stations like Mir, Ariane commercial dominance, Hubble, and the grand-tour outer planet Voyager probes."
+iss-discovery,ISS & Planetary Era,1998–2011,4,"International Space Station assembly, flagship Mars rovers, Saturn's Cassini-Huygens tour, Kepler exoplanet hunting, and New Horizons."
+commercial-reuse,Commercial & Reusable Era,2012–2021,5,"Propulsive booster landings, commercial crew transport, smallsat launch innovation, JWST deployment, Tiangong, and Mars rotorcraft."
+new-horizon-artemis,Super-Heavy & Artemis Era,2022–Present,6,"Full-flow methalox super-heavy rockets, Artemis lunar flights, next-generation Ariane 6 and H3 fleets, lunar south-pole landings, and ocean-world clippers."

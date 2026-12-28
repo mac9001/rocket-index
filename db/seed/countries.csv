@@ -1,0 +1,15 @@
+id,name,iso2,region_id
+us,United States,US,north-america
+ru,Russia / USSR,RU,russia-eurasia
+eu,European Union / ESA,EU,europe
+fr,France,FR,europe
+it,Italy,IT,europe
+gb,United Kingdom,GB,europe
+ua,Ukraine,UA,russia-eurasia
+cn,China,CN,east-asia
+jp,Japan,JP,east-asia
+kr,South Korea,KR,east-asia
+in,India,IN,south-asia
+nz,New Zealand,NZ,oceania
+il,Israel,IL,middle-east
+intl,International,UN,international
