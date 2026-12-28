@@ -1,0 +1,6 @@
+id,name,sort_order,description
+active,Active,1,"Currently operational launch vehicles, crewed spacecraft, stations, telescopes, or planetary vehicles conducting nominal primary missions."
+retired,Retired,2,"Decommissioned launch systems, retired crewed architectures, or deorbited space stations whose operational flight record is closed."
+in-development,In Development,3,"Next-generation launch vehicles or spacecraft undergoing flight testing, pad integration, or pre-launch engineering qualification."
+completed-mission,Completed Mission,4,"Robotic probes, landers, telescopes, or historic crew vehicles that successfully fulfilled their mission objectives before end-of-life."
+extended-mission,Extended Mission,5,"Spacecraft continuing scientific or interstellar operations well beyond their original baseline mission design lifetime."

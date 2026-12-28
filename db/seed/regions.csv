@@ -1,0 +1,9 @@
+id,name,sort_order,description
+north-america,North America,1,"Home to Kennedy Space Center, Cape Canaveral, Starbase, Vandenberg, and Wallops—driving the Apollo Moon landings, Space Shuttle, commercial reusability, and deep-space exploration."
+europe,Europe,2,"ESA and national European programs launching from Kourou's equatorial pad as well as early French, Italian, and pan-European deep-space science architectures."
+russia-eurasia,Russia & Eurasia,3,"The cradle of the Space Age, spanning Baikonur, Plesetsk, and Vostochny—responsible for Sputnik, Vostok, Soyuz, Salyut, Mir, Energia, and Ukrainian Zenit launch systems."
+east-asia,East Asia,4,"Rapidly advancing orbital fleets across China, Japan, and South Korea—spanning Long March heavy lifters, Tiangong, H3, sample-return probes, and lunar landers."
+south-asia,South Asia,5,"India's highly cost-efficient ISRO orbital ecosystem operating from Sriharikota, famed for PSLV polar reliability, LVM3 human-rated lift, and Chandrayaan-3's lunar south-pole landing."
+oceania,Oceania,6,"Southern-hemisphere launch corridors including Rocket Lab's Mahia Peninsula complex in New Zealand and Australia's historic Woomera test range."
+middle-east,Middle East,7,"Specialized retrograde orbital launch capability developed in Israel from Palmachim Airbase for lightweight Earth-observation satellites."
+international,International & Global,8,"Multilateral spaceflight infrastructure and equatorial ocean-launched platforms uniting engineering teams across multiple continents."
